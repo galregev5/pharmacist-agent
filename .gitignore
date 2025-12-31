@@ -1,0 +1,39 @@
+# --- Python & Virtual Environments ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.venv/
+
+# --- Environment Variables & Secrets (CRITICAL) ---
+.env
+.env.local
+.env.*
+
+# --- Database (Never commit live data) ---
+*.db
+*.sqlite
+*.sqlite3
+pharmacy.db
+
+# --- Streamlit ---
+# Ignore secrets, but allow config.toml (themes/settings) to be committed
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# --- IDEs & Editors ---
+.idea/
+.vscode/
+*.swp
+
+# --- Operating System Junk ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# --- Logs & Testing ---
+*.log
+.pytest_cache/
+.mypy_cache/
